@@ -1,0 +1,14 @@
+{
+  "name": "aminultv",
+  "version": "1.0.0",
+  "description": "Live TV streaming platform with admin panel",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"No tests available\" && exit 0"
+  },
+  "keywords": ["live-tv", "streaming"],
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.3.1"
+  }
+}
